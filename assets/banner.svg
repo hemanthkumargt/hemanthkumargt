@@ -1,6 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 300" width="1000" height="300" font-family="'Courier New',monospace" shape-rendering="crispEdges">
 <defs>
-  <!-- ====== BLOCK TEXTURES (tiled = real Minecraft look) ====== -->
   <pattern id="grass" width="20" height="20" patternUnits="userSpaceOnUse">
     <rect width="20" height="20" fill="#8a5f3b"/>
     <rect x="2" y="12" width="4" height="4" fill="#79512f"/>
@@ -14,7 +13,6 @@
     <rect x="19" width="1" height="20" fill="#0000001a"/>
     <rect y="19" width="20" height="1" fill="#0000001a"/>
   </pattern>
-
   <pattern id="dirt" width="20" height="20" patternUnits="userSpaceOnUse">
     <rect width="20" height="20" fill="#8a5f3b"/>
     <rect x="3"  y="3"  width="4" height="4" fill="#79512f"/>
@@ -25,7 +23,6 @@
     <rect x="19" width="1" height="20" fill="#0000001a"/>
     <rect y="19" width="20" height="1" fill="#0000001a"/>
   </pattern>
-
   <pattern id="stone" width="20" height="20" patternUnits="userSpaceOnUse">
     <rect width="20" height="20" fill="#8e8e8e"/>
     <rect x="3"  y="4"  width="5" height="4" fill="#7e7e7e"/>
@@ -35,7 +32,6 @@
     <rect x="19" width="1" height="20" fill="#00000020"/>
     <rect y="19" width="20" height="1" fill="#00000020"/>
   </pattern>
-
   <pattern id="path" width="20" height="20" patternUnits="userSpaceOnUse">
     <rect width="20" height="20" fill="#9a8e7a"/>
     <rect x="2"  y="3"  width="5" height="4" fill="#877c69"/>
@@ -45,7 +41,6 @@
     <rect width="20" height="3" fill="#b3a893"/>
     <rect x="19" width="1" height="20" fill="#0000001f"/>
   </pattern>
-
   <pattern id="leaf" width="20" height="20" patternUnits="userSpaceOnUse">
     <rect width="20" height="20" fill="#3f8c2b"/>
     <rect x="2"  y="2"  width="5" height="5" fill="#4ea336"/>
@@ -55,7 +50,6 @@
     <rect x="19" width="1" height="20" fill="#00000022"/>
     <rect y="19" width="20" height="1" fill="#00000022"/>
   </pattern>
-
   <pattern id="cherry" width="20" height="20" patternUnits="userSpaceOnUse">
     <rect width="20" height="20" fill="#f0a6c4"/>
     <rect x="2"  y="3"  width="5" height="5" fill="#ffc2d8"/>
@@ -65,110 +59,87 @@
     <rect x="19" width="1" height="20" fill="#00000018"/>
     <rect y="19" width="20" height="1" fill="#00000018"/>
   </pattern>
-
   <pattern id="log" width="20" height="20" patternUnits="userSpaceOnUse">
     <rect width="20" height="20" fill="#6b4c2a"/>
     <rect x="3"  width="3" height="20" fill="#5a3f22"/>
     <rect x="12" width="4" height="20" fill="#7d5a33"/>
     <rect y="19" width="20" height="1" fill="#00000022"/>
   </pattern>
-
   <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
     <stop offset="0" stop-color="#4d82e8"/>
     <stop offset="0.55" stop-color="#79a7ff"/>
     <stop offset="1" stop-color="#b9d8ff"/>
   </linearGradient>
-
-  <linearGradient id="redg" x1="0" y1="0" x2="0" y2="1">
-    <stop offset="0" stop-color="#ff5a4e"/><stop offset="0.38" stop-color="#e10600"/><stop offset="1" stop-color="#8d0300"/>
-  </linearGradient>
-  <linearGradient id="carbon" x1="0" y1="0" x2="0" y2="1">
-    <stop offset="0" stop-color="#2d313a"/><stop offset="1" stop-color="#0b0d11"/>
-  </linearGradient>
-  <radialGradient id="tyre" cx="0.42" cy="0.4" r="0.62">
-    <stop offset="0.5" stop-color="#20242b"/><stop offset="0.82" stop-color="#2b2f38"/><stop offset="1" stop-color="#0b0c10"/>
-  </radialGradient>
 </defs>
 
 <!-- ================= SKY ================= -->
 <rect width="1000" height="300" fill="url(#sky)"/>
 
-<!-- Minecraft square sun -->
-<g>
-  <rect x="872" y="24" width="52" height="52" fill="#fff6c0" opacity="0.35"/>
-  <rect x="880" y="32" width="36" height="36" fill="#ffee88"/>
-</g>
+<!-- square Minecraft sun -->
+<rect x="236" y="24" width="48" height="48" fill="#fff6c0" opacity="0.35"/>
+<rect x="244" y="32" width="32" height="32" fill="#ffee88"/>
 
-<!-- Blocky clouds -->
+<!-- blocky clouds -->
 <g fill="#ffffff" opacity="0.95">
   <g>
-    <animateTransform attributeName="transform" type="translate" values="0 0; 40 0; 0 0" dur="30s" repeatCount="indefinite"/>
-    <rect x="90" y="46" width="100" height="16"/><rect x="110" y="32" width="60" height="14"/>
-    <rect x="150" y="62" width="48" height="12"/>
-  </g>
-  <g>
-    <animateTransform attributeName="transform" type="translate" values="0 0; -34 0; 0 0" dur="38s" repeatCount="indefinite"/>
-    <rect x="764" y="40" width="86" height="14"/><rect x="786" y="28" width="46" height="12"/>
+    <animateTransform attributeName="transform" type="translate" values="0 0; 36 0; 0 0" dur="32s" repeatCount="indefinite"/>
+    <rect x="70" y="44" width="96" height="16"/><rect x="92" y="30" width="56" height="14"/>
+    <rect x="128" y="60" width="44" height="12"/>
   </g>
   <g opacity="0.8">
-    <animateTransform attributeName="transform" type="translate" values="0 0; 26 0; 0 0" dur="46s" repeatCount="indefinite"/>
-    <rect x="430" y="96" width="70" height="12"/>
+    <animateTransform attributeName="transform" type="translate" values="0 0; 24 0; 0 0" dur="46s" repeatCount="indefinite"/>
+    <rect x="392" y="100" width="66" height="12"/>
   </g>
 </g>
 
-<!-- Distant blocky hills -->
+<!-- distant blocky hills -->
 <g opacity="0.85">
   <rect x="0"   y="172" width="130" height="30" fill="#7a5331"/>
   <rect x="0"   y="172" width="130" height="7"  fill="#4f8a2c"/>
-  <rect x="34"  y="156" width="64"  height="18" fill="#7a5331"/>
-  <rect x="34"  y="156" width="64"  height="7"  fill="#4f8a2c"/>
-  <rect x="600" y="168" width="160" height="34" fill="#7a5331"/>
-  <rect x="600" y="168" width="160" height="7"  fill="#4f8a2c"/>
-  <rect x="652" y="152" width="76"  height="18" fill="#7a5331"/>
-  <rect x="652" y="152" width="76"  height="7"  fill="#4f8a2c"/>
+  <rect x="300" y="176" width="130" height="26" fill="#7a5331"/>
+  <rect x="300" y="176" width="130" height="7"  fill="#4f8a2c"/>
+  <rect x="352" y="162" width="58"  height="16" fill="#7a5331"/>
+  <rect x="352" y="162" width="58"  height="7"  fill="#4f8a2c"/>
 </g>
 
 <!-- ================= TERRAIN ================= -->
 <rect x="0" y="200" width="1000" height="20" fill="url(#grass)"/>
 <rect x="0" y="220" width="1000" height="40" fill="url(#dirt)"/>
 <rect x="0" y="260" width="1000" height="40" fill="url(#stone)"/>
-<!-- gravel path the car sits on -->
-<rect x="440" y="200" width="460" height="20" fill="url(#path)"/>
+<rect x="556" y="200" width="444" height="20" fill="url(#path)"/>
 
-<!-- flowers / grass tufts -->
+<!-- flowers / tufts -->
 <g>
-  <rect x="226" y="192" width="5" height="8" fill="#3f8c2b"/><rect x="224" y="188" width="9" height="5" fill="#e8484a"/>
-  <rect x="258" y="193" width="5" height="7" fill="#3f8c2b"/><rect x="256" y="189" width="9" height="5" fill="#ffd93d"/>
-  <rect x="396" y="192" width="5" height="8" fill="#3f8c2b"/><rect x="394" y="188" width="9" height="5" fill="#e8484a"/>
-  <rect x="946" y="193" width="5" height="7" fill="#3f8c2b"/><rect x="944" y="189" width="9" height="5" fill="#ffffff"/>
-  <rect x="60"  y="193" width="4" height="7" fill="#4ea336"/><rect x="66" y="196" width="4" height="4" fill="#4ea336"/>
+  <rect x="150" y="192" width="5" height="8" fill="#3f8c2b"/><rect x="148" y="188" width="9" height="5" fill="#e8484a"/>
+  <rect x="262" y="193" width="5" height="7" fill="#3f8c2b"/><rect x="260" y="189" width="9" height="5" fill="#ffd93d"/>
+  <rect x="430" y="192" width="5" height="8" fill="#3f8c2b"/><rect x="428" y="188" width="9" height="5" fill="#ffffff"/>
+  <rect x="500" y="193" width="4" height="7" fill="#4ea336"/><rect x="506" y="196" width="4" height="4" fill="#4ea336"/>
 </g>
 
-<!-- ================= OAK TREE (left) ================= -->
+<!-- ================= CHERRY TREE (far left) ================= -->
 <g>
-  <rect x="104" y="150" width="20" height="50" fill="url(#log)"/>
-  <rect x="64"  y="110" width="100" height="40" fill="url(#leaf)"/>
-  <rect x="84"  y="92"  width="60"  height="20" fill="url(#leaf)"/>
-  <rect x="54"  y="122" width="20"  height="20" fill="url(#leaf)"/>
-  <rect x="154" y="122" width="20"  height="20" fill="url(#leaf)"/>
-</g>
-
-<!-- ================= CHERRY TREE (right) ================= -->
-<g>
-  <rect x="906" y="146" width="20" height="54" fill="url(#log)"/>
-  <rect x="860" y="104" width="112" height="42" fill="url(#cherry)"/>
-  <rect x="882" y="86"  width="68"  height="20" fill="url(#cherry)"/>
-  <rect x="848" y="118" width="18"  height="20" fill="url(#cherry)"/>
-  <rect x="966" y="118" width="18"  height="20" fill="url(#cherry)"/>
-  <!-- falling petals -->
+  <rect x="62" y="146" width="20" height="54" fill="url(#log)"/>
+  <rect x="16" y="104" width="112" height="42" fill="url(#cherry)"/>
+  <rect x="38" y="86"  width="68"  height="20" fill="url(#cherry)"/>
+  <rect x="4"  y="118" width="16"  height="20" fill="url(#cherry)"/>
+  <rect x="124" y="118" width="16" height="20" fill="url(#cherry)"/>
   <g fill="#ffc2d8">
-    <rect x="840" y="160" width="5" height="5"><animate attributeName="y" values="160;196" dur="5s" repeatCount="indefinite"/></rect>
-    <rect x="978" y="150" width="5" height="5"><animate attributeName="y" values="150;196" dur="6.5s" repeatCount="indefinite"/></rect>
+    <rect x="8" y="160" width="5" height="5"><animate attributeName="y" values="160;196" dur="5s" repeatCount="indefinite"/></rect>
+    <rect x="132" y="152" width="5" height="5"><animate attributeName="y" values="152;196" dur="6.5s" repeatCount="indefinite"/></rect>
   </g>
 </g>
 
+<!-- ================= OAK TREE ================= -->
+<g>
+  <rect x="190" y="150" width="20" height="50" fill="url(#log)"/>
+  <rect x="152" y="112" width="96" height="38" fill="url(#leaf)"/>
+  <rect x="172" y="94"  width="56" height="20" fill="url(#leaf)"/>
+  <rect x="142" y="124" width="16" height="20" fill="url(#leaf)"/>
+  <rect x="242" y="124" width="16" height="20" fill="url(#leaf)"/>
+</g>
+
 <!-- ================= WARDEN ================= -->
-<g transform="translate(252,104)">
+<g transform="translate(330,104)">
   <rect x="18" y="-14" width="6" height="18" fill="#0e2f33"/>
   <rect x="44" y="-14" width="6" height="18" fill="#0e2f33"/>
   <rect x="16" y="-20" width="10" height="9" fill="#2fe8c6"><animate attributeName="opacity" values="1;0.35;1" dur="2.2s" repeatCount="indefinite"/></rect>
@@ -185,52 +156,116 @@
   <rect x="38" y="70" width="16" height="26" fill="#0d2f34"/>
 </g>
 
-<!-- ================= REAL F1 CAR ================= -->
-<g transform="translate(470,102)" shape-rendering="auto">
-  <animateTransform attributeName="transform" type="translate" values="470 102; 473 102; 470 102" dur="1.3s" repeatCount="indefinite"/>
-  <ellipse cx="140" cy="100" rx="150" ry="8" fill="#00000030"/>
-  <!-- rear wing -->
-  <rect x="-9" y="-2" width="13" height="36" rx="2" fill="url(#carbon)"/>
-  <rect x="-3" y="0"  width="42" height="7" rx="2" fill="url(#redg)"/>
-  <rect x="-3" y="13" width="42" height="8" rx="2" fill="url(#carbon)"/>
-  <rect x="7"  y="29" width="30" height="5" fill="url(#carbon)"/>
-  <!-- floor -->
-  <path d="M8,66 L252,66 L252,74 L30,76 Q12,74 8,68 Z" fill="url(#carbon)"/>
-  <!-- body -->
-  <path d="M30,48 Q34,35 55,35 L97,35 Q105,19 121,25 L151,35 Q211,39 247,51 L272,55 L253,61 Q181,65 151,61 L60,61 Q37,59 30,51 Z" fill="url(#redg)"/>
-  <path d="M40,42 Q84,33 146,42" stroke="#ffffff" stroke-width="2.5" fill="none" opacity="0.32"/>
-  <path d="M101,35 Q113,17 127,25 L127,35 Z" fill="url(#carbon)"/>
-  <!-- sidepod -->
-  <path d="M121,45 L177,49 Q189,51 191,59 L121,59 Z" fill="#b60400"/>
-  <rect x="129" y="47" width="16" height="12" rx="3" fill="#15181d"/>
-  <path d="M121,59 L191,59 L187,63 L121,63 Z" fill="#6a0200" opacity="0.6"/>
-  <!-- halo + helmet -->
-  <path d="M87,35 Q79,19 97,19 L121,25" fill="none" stroke="url(#carbon)" stroke-width="7"/>
-  <rect x="93" y="23" width="22" height="14" rx="6" fill="#efefef"/>
-  <rect x="97" y="27" width="15" height="5" fill="#2a6cff"/>
-  <rect x="99" y="21" width="10" height="4" fill="#e10600"/>
-  <!-- roundel -->
-  <circle cx="65" cy="47" r="9" fill="#ffffff"/>
-  <text x="65" y="51" font-size="11" font-weight="bold" fill="#e10600" text-anchor="middle" font-family="Arial,sans-serif">7</text>
-  <!-- nose + front wing -->
-  <path d="M247,51 L288,55 L272,59 L251,57 Z" fill="url(#redg)"/>
-  <rect x="266" y="55" width="30" height="4" rx="1" fill="url(#redg)"/>
-  <rect x="264" y="60" width="32" height="4" rx="1" fill="url(#carbon)"/>
-  <rect x="262" y="65" width="34" height="4" rx="1" fill="url(#redg)"/>
-  <rect x="292" y="51" width="6"  height="22" rx="1" fill="url(#carbon)"/>
-  <!-- suspension -->
-  <path d="M151,59 L198,78 M177,59 L212,76" stroke="#0b0d11" stroke-width="3"/>
-  <path d="M58,61 L48,78 M80,61 L67,78" stroke="#0b0d11" stroke-width="3"/>
-  <!-- tyres -->
-  <circle cx="56" cy="74" r="28" fill="url(#tyre)"/>
-  <circle cx="56" cy="74" r="12" fill="#3b4049"/><circle cx="56" cy="74" r="5" fill="#15181d"/>
-  <path d="M56,49 A25,25 0 0 1 81,74" stroke="#ffffff" stroke-width="2" fill="none" opacity="0.16"/>
-  <circle cx="208" cy="76" r="25" fill="url(#tyre)"/>
-  <circle cx="208" cy="76" r="11" fill="#3b4049"/><circle cx="208" cy="76" r="4" fill="#15181d"/>
-  <path d="M208,54 A22,22 0 0 1 230,76" stroke="#ffffff" stroke-width="2" fill="none" opacity="0.16"/>
+<!-- ================= BLACK SMOKE (billowing up-right) ================= -->
+<g>
+  <animateTransform attributeName="transform" type="translate" values="0 0; 6 -4; 0 0" dur="6s" repeatCount="indefinite"/>
+  <!-- puff 1 -->
+  <g fill="#30302f"><rect x="796" y="112" width="40" height="22"/><rect x="806" y="104" width="22" height="38"/></g>
+  <!-- puff 2 -->
+  <g fill="#262625"><rect x="824" y="80" width="56" height="30"/><rect x="838" y="68" width="30" height="54"/></g>
+  <g fill="#3a3a38"><rect x="830" y="84" width="16" height="14"/></g>
+  <!-- puff 3 -->
+  <g fill="#1f1f1e"><rect x="862" y="46" width="72" height="38"/><rect x="880" y="32" width="38" height="66"/></g>
+  <g fill="#343432"><rect x="872" y="52" width="20" height="16"/></g>
+  <!-- puff 4 (biggest) -->
+  <g fill="#191918"><rect x="906" y="14" width="88" height="46"/><rect x="928" y="2" width="46" height="74"/></g>
+  <g fill="#2e2e2c"><rect x="918" y="22" width="24" height="18"/></g>
+  <!-- trailing wisps -->
+  <g fill="#2a2a29" opacity="0.8"><rect x="958" y="66" width="30" height="16"/><rect x="786" y="92" width="18" height="14"/></g>
 </g>
 
-<!-- ================= TITLE (Minecraft GUI panel) ================= -->
+<!-- ================= PIXEL F1 CAR (on fire) ================= -->
+<g transform="translate(600,104) scale(4)">
+  <!-- floor shadow -->
+  <rect x="4" y="23" width="66" height="2" fill="#00000030"/>
+
+  <!-- front wing (left) -->
+  <rect x="0"  y="20" width="14" height="1" fill="#16264f"/>
+  <rect x="0"  y="21" width="14" height="2" fill="#0d1733"/>
+  <rect x="2"  y="19" width="7"  height="1" fill="#d2232a"/>
+  <!-- nose -->
+  <rect x="9"  y="17" width="10" height="3" fill="#16264f"/>
+  <rect x="10" y="18" width="6"  height="2" fill="#d2232a"/>
+  <rect x="12" y="19" width="4"  height="1" fill="#f5c542"/>
+  <rect x="16" y="16" width="12" height="4" fill="#16264f"/>
+
+  <!-- chassis / body -->
+  <rect x="24" y="16" width="38" height="4" fill="#16264f"/>
+  <rect x="24" y="20" width="36" height="1" fill="#0d1733"/>
+  <!-- sidepod -->
+  <rect x="36" y="15" width="20" height="5" fill="#27406f"/>
+  <rect x="37" y="16" width="4"  height="3" fill="#0d1733"/>
+  <rect x="44" y="16" width="9"  height="2" fill="#d2232a"/>
+  <!-- engine cover / airbox -->
+  <rect x="45" y="11" width="9"  height="5" fill="#16264f"/>
+  <rect x="47" y="10" width="4"  height="1" fill="#0d1733"/>
+  <rect x="54" y="13" width="7"  height="3" fill="#16264f"/>
+  <!-- cockpit + halo + helmet -->
+  <rect x="31" y="14" width="15" height="2" fill="#27406f"/>
+  <rect x="32" y="11" width="14" height="1" fill="#0d1733"/>
+  <rect x="32" y="12" width="1"  height="3" fill="#0d1733"/>
+  <rect x="45" y="12" width="1"  height="3" fill="#0d1733"/>
+  <rect x="36" y="12" width="7"  height="3" fill="#e8e8e8"/>
+  <rect x="37" y="13" width="5"  height="1" fill="#16264f"/>
+  <!-- rear wing -->
+  <rect x="63" y="9"  width="13" height="2" fill="#16264f"/>
+  <rect x="63" y="12" width="13" height="1" fill="#d2232a"/>
+  <rect x="74" y="8"  width="3"  height="7" fill="#0d1733"/>
+  <rect x="67" y="13" width="2"  height="3" fill="#0d1733"/>
+  <!-- floor edge -->
+  <rect x="14" y="22" width="52" height="1" fill="#0d1733"/>
+
+  <!-- FRONT TYRE -->
+  <rect x="17" y="14" width="7" height="1" fill="#141418"/>
+  <rect x="16" y="15" width="9" height="8" fill="#141418"/>
+  <rect x="17" y="23" width="7" height="1" fill="#141418"/>
+  <rect x="18" y="17" width="5" height="4" fill="#d9a62b"/>
+  <rect x="19" y="18" width="3" height="2" fill="#8a8a8a"/>
+  <!-- REAR TYRE -->
+  <rect x="57" y="13" width="9"  height="1" fill="#141418"/>
+  <rect x="56" y="14" width="11" height="9" fill="#141418"/>
+  <rect x="57" y="23" width="9"  height="1" fill="#141418"/>
+  <rect x="58" y="16" width="7"  height="5" fill="#d9a62b"/>
+  <rect x="59" y="17" width="5"  height="3" fill="#8a8a8a"/>
+</g>
+
+<!-- ================= FIRE ================= -->
+<g>
+  <animate attributeName="opacity" values="1;0.92;1" dur="0.5s" repeatCount="indefinite"/>
+  <!-- outer red tongues -->
+  <g fill="#e0291c">
+    <rect x="756" y="140" width="12" height="32"/>
+    <rect x="768" y="116" width="12" height="56"/>
+    <rect x="780" y="96"  width="12" height="76"/>
+    <rect x="792" y="80"  width="12" height="88"/>
+    <rect x="804" y="70"  width="12" height="94"/>
+    <rect x="816" y="86"  width="12" height="76"/>
+    <rect x="828" y="106" width="12" height="54"/>
+    <rect x="840" y="130" width="12" height="30"/>
+  </g>
+  <!-- mid orange -->
+  <g fill="#ff8c1a">
+    <rect x="772" y="132" width="12" height="40"/>
+    <rect x="784" y="112" width="12" height="58"/>
+    <rect x="796" y="96"  width="12" height="70"/>
+    <rect x="808" y="88"  width="12" height="74"/>
+    <rect x="820" y="104" width="12" height="56"/>
+    <rect x="832" y="124" width="8"  height="34"/>
+  </g>
+  <!-- inner yellow core -->
+  <g fill="#ffd23f">
+    <rect x="788" y="128" width="12" height="40"/>
+    <rect x="800" y="112" width="12" height="52"/>
+    <rect x="812" y="120" width="12" height="42"/>
+  </g>
+  <!-- embers -->
+  <g fill="#ffb13d">
+    <rect x="776" y="74" width="6" height="6"><animate attributeName="y" values="80;52" dur="2.4s" repeatCount="indefinite"/><animate attributeName="opacity" values="1;0" dur="2.4s" repeatCount="indefinite"/></rect>
+    <rect x="828" y="78" width="5" height="5"><animate attributeName="y" values="86;58" dur="3s" repeatCount="indefinite"/><animate attributeName="opacity" values="1;0" dur="3s" repeatCount="indefinite"/></rect>
+  </g>
+</g>
+
+<!-- ================= TITLE ================= -->
 <g text-anchor="middle">
   <rect x="286" y="20" width="430" height="62" fill="#1b1b1f" opacity="0.92"/>
   <rect x="286" y="20" width="430" height="3" fill="#6f6f78" opacity="0.9"/>
