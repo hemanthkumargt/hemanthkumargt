@@ -1,7 +1,16 @@
 <!-- ====================== BANNER ====================== -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:4CAF50,100:1B5E20&height=190&section=header&text=Hemanth%20Kumar%20G%20T&fontColor=ffffff&fontSize=44&desc=B.Tech%20CSE%20'27%20%C2%B7%20builder%20of%20AI%20%26%20multi-agent%20worlds&descSize=18&descAlignY=64&v=2" width="100%"/>
+<div align="center">
 
-### ⛏️ `> hemanthkumargt joined the game`
+🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩
+
+# ⛏️ HEMANTH KUMAR G T
+### builder of AI &amp; multi-agent worlds
+
+🟫🟫🟫🟫🟫🟫🟫🟫🟫🟫🟫🟫🟫🟫🟫🟫🟫🟫🟫🟫🟫🟫
+
+</div>
+
+### `> hemanthkumargt joined the game`
 
 Amrita Vishwa Vidyapeetham · Bengaluru. I mine **applied-AI & multi-agent systems** down to bedrock — with a focus on **verifiable, sandboxed execution** of model-generated code. Playing in survival mode: open to **AI/ML & SDE internship roles**.
 
