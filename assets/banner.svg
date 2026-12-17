@@ -175,62 +175,78 @@
 </g>
 
 <!-- ================= PIXEL F1 CAR (on fire) ================= -->
-<g transform="translate(600,104) scale(4)">
+<g transform="translate(600,104) scale(3.2)">
   <!-- floor shadow -->
-  <rect x="4" y="23" width="66" height="2" fill="#00000030"/>
+  <rect x="6" y="29" width="80" height="1" fill="#00000035"/>
 
-  <!-- front wing (left) -->
-  <rect x="0"  y="20" width="14" height="1" fill="#16264f"/>
-  <rect x="0"  y="21" width="14" height="2" fill="#0d1733"/>
-  <rect x="2"  y="19" width="7"  height="1" fill="#d2232a"/>
-  <!-- nose -->
-  <rect x="9"  y="17" width="10" height="3" fill="#16264f"/>
-  <rect x="10" y="18" width="6"  height="2" fill="#d2232a"/>
-  <rect x="12" y="19" width="4"  height="1" fill="#f5c542"/>
-  <rect x="16" y="16" width="12" height="4" fill="#16264f"/>
+  <!-- FRONT WING -->
+  <rect x="0"  y="22" width="3"  height="6" fill="#0a1430"/>
+  <rect x="0"  y="25" width="19" height="1" fill="#152a52"/>
+  <rect x="0"  y="26" width="19" height="2" fill="#0a1430"/>
+  <rect x="3"  y="24" width="12" height="1" fill="#d2232a"/>
 
-  <!-- chassis / body -->
-  <rect x="24" y="16" width="38" height="4" fill="#16264f"/>
-  <rect x="24" y="20" width="36" height="1" fill="#0d1733"/>
-  <!-- sidepod -->
-  <rect x="36" y="15" width="20" height="5" fill="#27406f"/>
-  <rect x="37" y="16" width="4"  height="3" fill="#0d1733"/>
-  <rect x="44" y="16" width="9"  height="2" fill="#d2232a"/>
-  <!-- engine cover / airbox -->
-  <rect x="45" y="11" width="9"  height="5" fill="#16264f"/>
-  <rect x="47" y="10" width="4"  height="1" fill="#0d1733"/>
-  <rect x="54" y="13" width="7"  height="3" fill="#16264f"/>
-  <!-- cockpit + halo + helmet -->
-  <rect x="31" y="14" width="15" height="2" fill="#27406f"/>
-  <rect x="32" y="11" width="14" height="1" fill="#0d1733"/>
-  <rect x="32" y="12" width="1"  height="3" fill="#0d1733"/>
-  <rect x="45" y="12" width="1"  height="3" fill="#0d1733"/>
-  <rect x="36" y="12" width="7"  height="3" fill="#e8e8e8"/>
-  <rect x="37" y="13" width="5"  height="1" fill="#16264f"/>
-  <!-- rear wing -->
-  <rect x="63" y="9"  width="13" height="2" fill="#16264f"/>
-  <rect x="63" y="12" width="13" height="1" fill="#d2232a"/>
-  <rect x="74" y="8"  width="3"  height="7" fill="#0d1733"/>
-  <rect x="67" y="13" width="2"  height="3" fill="#0d1733"/>
+  <!-- NOSE -->
+  <rect x="12" y="22" width="14" height="4" fill="#152a52"/>
+  <rect x="22" y="20" width="16" height="6" fill="#152a52"/>
+  <rect x="13" y="23" width="11" height="2" fill="#d2232a"/>
+  <rect x="15" y="24" width="7"  height="1" fill="#f5c542"/>
+
+  <!-- CHASSIS -->
+  <rect x="30" y="20" width="44" height="6" fill="#152a52"/>
+  <rect x="30" y="26" width="42" height="1" fill="#0a1430"/>
+  <rect x="34" y="21" width="10" height="2" fill="#27406f"/>
+
+  <!-- SIDEPOD -->
+  <rect x="44" y="19" width="24" height="7" fill="#27406f"/>
+  <rect x="45" y="20" width="5"  height="4" fill="#0a1430"/>
+  <rect x="53" y="20" width="11" height="3" fill="#d2232a"/>
+  <rect x="44" y="26" width="24" height="1" fill="#0a1430"/>
+
+  <!-- ENGINE COVER + AIRBOX -->
+  <rect x="55" y="14" width="9"  height="6" fill="#152a52"/>
+  <rect x="57" y="13" width="5"  height="1" fill="#0a1430"/>
+  <rect x="64" y="17" width="10" height="4" fill="#152a52"/>
+
+  <!-- COCKPIT + HALO + HELMET -->
+  <rect x="38" y="15" width="18" height="1" fill="#0a1430"/>
+  <rect x="38" y="16" width="1"  height="4" fill="#0a1430"/>
+  <rect x="55" y="16" width="1"  height="4" fill="#0a1430"/>
+  <rect x="40" y="18" width="16" height="2" fill="#27406f"/>
+  <rect x="44" y="15" width="8"  height="4" fill="#e8e8e8"/>
+  <rect x="45" y="16" width="6"  height="1" fill="#152a52"/>
+  <rect x="46" y="14" width="4"  height="1" fill="#d2232a"/>
+
+  <!-- REAR WING -->
+  <rect x="78" y="11" width="16" height="3" fill="#152a52"/>
+  <rect x="78" y="14" width="16" height="1" fill="#0a1430"/>
+  <rect x="78" y="15" width="16" height="2" fill="#d2232a"/>
+  <rect x="91" y="10" width="3"  height="10" fill="#0a1430"/>
+  <rect x="82" y="17" width="2"  height="4" fill="#0a1430"/>
+
   <!-- floor edge -->
-  <rect x="14" y="22" width="52" height="1" fill="#0d1733"/>
+  <rect x="16" y="28" width="60" height="1" fill="#0a1430"/>
 
   <!-- FRONT TYRE -->
-  <rect x="17" y="14" width="7" height="1" fill="#141418"/>
-  <rect x="16" y="15" width="9" height="8" fill="#141418"/>
-  <rect x="17" y="23" width="7" height="1" fill="#141418"/>
-  <rect x="18" y="17" width="5" height="4" fill="#d9a62b"/>
-  <rect x="19" y="18" width="3" height="2" fill="#8a8a8a"/>
+  <rect x="22" y="17" width="8"  height="1" fill="#141418"/>
+  <rect x="21" y="18" width="10" height="1" fill="#141418"/>
+  <rect x="20" y="19" width="12" height="9" fill="#141418"/>
+  <rect x="21" y="28" width="10" height="1" fill="#141418"/>
+  <rect x="22" y="29" width="8"  height="1" fill="#141418"/>
+  <rect x="23" y="21" width="6"  height="5" fill="#e0ae2e"/>
+  <rect x="24" y="22" width="4"  height="3" fill="#9a9a9a"/>
+
   <!-- REAR TYRE -->
-  <rect x="57" y="13" width="9"  height="1" fill="#141418"/>
-  <rect x="56" y="14" width="11" height="9" fill="#141418"/>
-  <rect x="57" y="23" width="9"  height="1" fill="#141418"/>
-  <rect x="58" y="16" width="7"  height="5" fill="#d9a62b"/>
-  <rect x="59" y="17" width="5"  height="3" fill="#8a8a8a"/>
+  <rect x="70" y="16" width="10" height="1" fill="#141418"/>
+  <rect x="69" y="17" width="12" height="1" fill="#141418"/>
+  <rect x="67" y="18" width="16" height="10" fill="#141418"/>
+  <rect x="69" y="28" width="12" height="1" fill="#141418"/>
+  <rect x="70" y="29" width="10" height="1" fill="#141418"/>
+  <rect x="71" y="21" width="8"  height="5" fill="#e0ae2e"/>
+  <rect x="72" y="22" width="6"  height="3" fill="#9a9a9a"/>
 </g>
 
 <!-- ================= FIRE ================= -->
-<g>
+<g transform="translate(16,0)">
   <animate attributeName="opacity" values="1;0.92;1" dur="0.5s" repeatCount="indefinite"/>
   <!-- outer red tongues -->
   <g fill="#e0291c">
