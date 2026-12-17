@@ -1,5 +1,5 @@
 <!-- ====================== BANNER ====================== -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:4CAF50,100:1B5E20&height=190&section=header&text=Hemanth%20Kumar%20G%20T&fontColor=ffffff&fontSize=44&desc=B.Tech%20CSE%20'27%20%C2%B7%20builder%20of%20AI%20%26%20multi-agent%20worlds&descSize=18&descAlignY=64" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:4CAF50,100:1B5E20&height=190&section=header&text=Hemanth%20Kumar%20G%20T&fontColor=ffffff&fontSize=44&desc=B.Tech%20CSE%20'27%20%C2%B7%20builder%20of%20AI%20%26%20multi-agent%20worlds&descSize=18&descAlignY=64&v=2" width="100%"/>
 
 ### ⛏️ `> hemanthkumargt joined the game`
 
@@ -49,7 +49,7 @@ Amrita Vishwa Vidyapeetham · Bengaluru. I mine **applied-AI & multi-agent syste
 ## 📊 Server Stats
 
 <p>
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=hemanthkumargt&show_icons=true&hide_border=true&bg_color=161b12&title_color=5fd345&icon_color=5fd345&text_color=c8e6c9&include_all_commits=true"/>
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=hemanthkumargt&show_icons=true&hide_border=true&bg_color=161b12&title_color=5fd345&icon_color=5fd345&text_color=c8e6c9"/>
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hemanthkumargt&layout=compact&hide_border=true&bg_color=161b12&title_color=5fd345&text_color=c8e6c9&langs_count=8"/>
 </p>
 
