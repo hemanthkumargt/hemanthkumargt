@@ -338,34 +338,45 @@ def blossom(cx, cy, r=3):
             if dx * dx + dy * dy > r * r + 1:
                 continue
             k = (dx * dx + dy * dy) ** 0.5 / r
-            idx = 0 if k < 0.35 else (1 if k < 0.7 else 2)
+            idx = 0 if k < 0.38 else (1 if k < 0.72 else 2)
             c = PINKS[idx]
-            if nz(x, y, 41) > 0.82:
+            if nz(x, y, 41) > 0.84:
                 c = PINKS[3]
             put(x, y, 'tree', mix(c, (0, 0, 0), 0.10 * nz(x, y, 43)))
-    put(cx, cy, 'tree', (250, 214, 110))          # stamen
+    if r >= 4:                                     # bigger flowers get a
+        for (ox, oy) in ((0, 0), (1, 0), (0, 1), (-1, 0), (0, -1)):
+            put(cx + ox, cy + oy, 'tree', (250, 214, 110))   # stamen cluster
+    else:
+        put(cx, cy, 'tree', (250, 214, 110))
 
 
-# main bough sweeping in from the top-left, with offshoots
-branch(-4, 2, 58, 16, 4)
-branch(30, 10, 64, 2, 3)
-branch(46, 14, 96, 26, 3)
-branch(70, 20, 104, 10, 2)
-branch(18, 7, 40, 30, 2)
-branch(86, 24, 126, 34, 2)
-branch(36, 26, 58, 40, 2)
+# a heavy bough sweeping in from the top-left, framing the scene
+BOUGHS = [
+    (-8, 5, 86, 26, 8),
+    (38, 16, 130, 5, 6),
+    (76, 22, 172, 34, 6),
+    (128, 10, 214, 24, 5),
+    (16, 11, 60, 54, 5),
+    (-4, 30, 48, 72, 5),
+    (154, 30, 228, 15, 4),
+    (98, 28, 150, 62, 4),
+    (190, 20, 246, 40, 4),
+]
+for (x0, y0, x1, y1, t) in BOUGHS:
+    branch(x0, y0, x1, y1, t)
 
-CLUSTERS = [(-2, 1), (8, 5), (16, 2), (22, 10), (30, 6), (34, 16), (41, 3),
-            (44, 12), (50, 20), (56, 8), (60, 1), (64, 14), (52, 30), (40, 33),
-            (70, 22), (76, 12), (82, 27), (90, 18), (96, 30), (104, 9),
-            (110, 22), (118, 32), (126, 36), (30, 24), (20, 18), (10, 13),
-            (62, 36), (88, 38), (100, 38)]
-for (bx, by) in CLUSTERS:
-    blossom(bx, by, 3)
-    for k in range(3):
-        ox = int((nz(bx, by, 50 + k) - 0.5) * 11)
-        oy = int((nz(bx, by, 60 + k) - 0.5) * 9)
-        blossom(bx + ox, by + oy, 2)
+# blossoms clustered along every bough
+for bi, (x0, y0, x1, y1, t) in enumerate(BOUGHS):
+    steps = max(4, int(((x1 - x0) ** 2 + (y1 - y0) ** 2) ** 0.5 / 8))
+    for i in range(steps + 1):
+        s = i / steps
+        bx = x0 + s * (x1 - x0) + (nz(bi, i, 71) - 0.5) * 15
+        by = y0 + s * (y1 - y0) + (nz(bi, i, 73) - 0.5) * 15
+        blossom(bx, by, 5)
+        for k in range(3):
+            ox = int((nz(bi * 7 + i, k, 80) - 0.5) * 18)
+            oy = int((nz(bi * 7 + i, k, 90) - 0.5) * 16)
+            blossom(bx + ox, by + oy, 3 if k else 4)
 
 
 # ================================================================ QUANTISE
